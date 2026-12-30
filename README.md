@@ -28,7 +28,8 @@
 
 ### Qué hace
 
-- **Rápido:** lee solo la cabecera de cada archivo, sin abrir el video.
+- **Rápido:** lee solo la cabecera de cada archivo, sin abrir el video, y recuerda los que ya leyó: la próxima vez solo mira los nuevos.
+- **Elegís viendo:** el selector de carpetas muestra las miniaturas y cuántos videos hay adentro.
 - **Grupos por resolución:** con la cantidad de videos y cuánto ocupa cada grupo.
 - **Se ordena por lo que quieras:** nombre, resolución, peso, duración, calidad, códec, fecha o carpeta.
 - **Borrado seguro:** va a la papelera de Windows y siempre pregunta antes.
@@ -79,7 +80,8 @@ Windows 10 u 11 de 64 bits. Tus videos no salen de tu compu: ReelScope solo se c
 Thousands of videos and no idea which ones are any good? Drop the folder and ReelScope shows the resolution, size, length, quality and codec of each one, grouped by resolution. Pick a group and move it or send it to the Recycle Bin in one go.
 
 - **Clean up:** get rid of low-quality videos mixed in with the good ones, or find the ones taking up the most space.
-- **Fast:** it only reads each file's header, without opening the video.
+- **Fast:** it only reads each file's header, without opening the video, and remembers the ones it has read, so next time it only checks new ones.
+- **See what you're choosing:** the folder picker shows thumbnails and how many videos are inside.
 - **Sort by anything:** name, resolution, size, length, quality, codec, date or folder.
 - **Safe:** files go to the Recycle Bin, and it always asks first. Moving never overwrites a file.
 - **Right-click:** open, open with another app or show in folder. You can also open a folder from Explorer with **Open with ReelScope**.
